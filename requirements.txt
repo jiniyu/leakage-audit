@@ -1,0 +1,5 @@
+pandas>=1.5,<4.0
+numpy>=1.23,<3.0
+scikit-learn>=1.2,<2.0
+# 可选：安装后自动加入 LightGBM 对比；也可用 --no-lgbm 跳过
+lightgbm>=4.0,<5.0
