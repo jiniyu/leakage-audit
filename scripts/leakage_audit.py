@@ -274,7 +274,7 @@ def build_risks(avail: Dict[str, Any], summary: pd.DataFrame,
         diff_txt = f"；编辑率最高/最低四分位标签均值 {hi:.3f} / {lo:.3f}" if (hi is not None and lo is not None) else ""
         risks.append({
             "level": "HIGH", "code": "POST_CUTOFF_EDIT_RATE",
-            "message": f"段级截止后编辑比例均值 {per['mean']*100:.1f}%，最高 {per['max']*100:.1f}%,"
+            "message": f"段级截止后编辑比例均值 {per['mean']*100:.1f}%，最高 {per['max']*100:.1f}%，"
                        f"{per['n_positive']}/{per['n_total']} 段存在编辑{diff_txt}。",
             "action": "用严格口径（剔除截止后编辑样本）重算早期特征与标签，再做消融对照。"
         })
