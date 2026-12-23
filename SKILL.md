@@ -75,6 +75,6 @@ python scripts/leakage_audit.py \
 
 - `scripts/leakage_audit.py` — 主审计 CLI。
 - `scripts/make_demo_data.py` — 带植入泄漏的合成数据生成器。
-- `examples/demo_table.csv` — 150 行 / 5 组演示表。
+- 运行 `make_demo_data.py` 可生成 150 行 / 5 组的 `examples/demo_table.csv`（生成物不入库）。
 - `references/methodology.md` — 审计方法论、各规则的统计依据与判读顺序。
 - `references/field_spec.md` — 输入参数表、输入 CSV 字段约定与输出文件/字段表。

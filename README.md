@@ -189,7 +189,7 @@ python scripts/leakage_audit.py --data your_table.csv \
 
 - [`references/methodology.md`](references/methodology.md) — 各规则的统计依据、基线与校准方法论、判读顺序。
 - [`references/field_spec.md`](references/field_spec.md) — 全部参数、输入 CSV 约定、输出文件与字段表。
-- [`examples/demo_table.csv`](examples/demo_table.csv) — 150 行 / 5 组演示表，含植入泄漏。
+- 演示表由 `scripts/make_demo_data.py` 一键生成（150 行 / 5 组，含植入泄漏；生成物不入库）。
 
 ---
 
@@ -201,8 +201,6 @@ leakage-audit/
 ├── scripts/
 │   ├── leakage_audit.py         # 主审计 CLI
 │   └── make_demo_data.py        # 带植入泄漏的合成数据生成器
-├── examples/
-│   └── demo_table.csv           # 150 行演示表
 ├── references/
 │   ├── methodology.md           # 审计方法论与判读顺序
 │   └── field_spec.md            # 参数与字段规范
